@@ -23,18 +23,10 @@
         </span>
       </div>
       
-      <!-- 占位符 -->
-      <span 
-        class="placeholder" 
-        v-if="smartSelectedNodes.length === 0 && !searchKeyword"
-      >
-        {{ placeholder }}
-      </span>
-      
       <!-- 搜索输入框 -->
       <input 
         v-model="searchKeyword"
-        placeholder=""
+        :placeholder="smartSelectedNodes.length === 0 ? placeholder : ''"
         class="search-input"
         @focus="handleInputFocus"
         @input="handleSearchInput"
@@ -73,7 +65,6 @@
             :expanded-ids="expandedIds"
             :checked-ids="checkedIds"
             :search-keyword="searchKeyword"
-            :matched-ids="matchedIds"
             :multiple="multiple"
             @toggle-expand="handleToggleExpand"
             @toggle-check="handleToggleCheck"

@@ -3,7 +3,6 @@
     <!-- 节点内容 -->
     <div 
       class="tree-node-content"
-      :class="{ 'is-highlighted': isMatched }"
       :style="{ paddingLeft: `${level * 20 + 8}px` }"
     >
       <!-- 展开/折叠图标 -->
@@ -61,7 +60,7 @@
 
 <script setup>
 import { computed } from 'vue';
-import { highlightText, isPartiallyChecked, areAllChildrenChecked } from '../utils/treeUtils';
+import { highlightText, isPartiallyChecked, areAllChildrenChecked, flattenTree } from '../utils/treeUtils';
 
 // Props
 const props = defineProps({
@@ -85,10 +84,6 @@ const props = defineProps({
     type: String,
     default: ''
   },
-  matchedIds: {
-    type: Set,
-    default: () => new Set()
-  },
   multiple: {
     type: Boolean,
     default: false
@@ -104,17 +99,9 @@ const isExpanded = computed(() => {
 });
 
 const isChecked = computed(() => {
-  // 如果当前节点被勾选，返回 true
-  if (props.checkedIds.has(props.node.id)) {
-    return true;
-  }
-  
-  // 如果所有子节点都被勾选，返回 true
-  if (props.node.hasChildren) {
-    return areAllChildrenChecked(props.node, props.checkedIds);
-  }
-  
-  return false;
+  // 只检查节点本身是否在 checkedIds 中
+  // 级联逻辑由 TreeSelector 维护，确保数据一致性
+  return props.checkedIds.has(props.node.id);
 });
 
 const isIndeterminate = computed(() => {
@@ -129,10 +116,6 @@ const isIndeterminate = computed(() => {
   
   // 检查是否有部分子节点被选中
   return isPartiallyChecked(props.node, props.checkedIds);
-});
-
-const isMatched = computed(() => {
-  return props.matchedIds.has(props.node.id);
 });
 
 const highlightedName = computed(() => {
@@ -185,10 +168,6 @@ const handleChildToggleCheck = (node, checked) => {
 
 .tree-node-content:hover {
   background-color: #f5f7fa;
-}
-
-.tree-node-content.is-highlighted {
-  background-color: #ecf5ff;
 }
 
 .expand-icon {
