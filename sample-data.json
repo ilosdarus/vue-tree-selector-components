@@ -1,0 +1,320 @@
+[
+  {
+    "name": "Frontend",
+    "children": [
+      {
+        "name": "Frameworks",
+        "children": [
+          { "name": "Vue" },
+          { "name": "React" },
+          { "name": "Svelte" },
+          { "name": "Angular" },
+          { "name": "SolidJS" },
+          { "name": "Preact" },
+          { "name": "Qwik" }
+        ]
+      },
+      {
+        "name": "Meta Frameworks",
+        "children": [
+          { "name": "Nuxt" },
+          { "name": "Next.js" },
+          { "name": "Remix" },
+          { "name": "SvelteKit" },
+          { "name": "Astro" }
+        ]
+      },
+      {
+        "name": "Languages",
+        "children": [
+          { "name": "JavaScript" },
+          { "name": "TypeScript" },
+          { "name": "CoffeeScript" },
+          { "name": "ReScript" }
+        ]
+      },
+      {
+        "name": "Styling",
+        "children": [
+          { "name": "CSS" },
+          { "name": "Sass" },
+          { "name": "Less" },
+          { "name": "Tailwind CSS" },
+          { "name": "Styled Components" },
+          { "name": "Emotion" }
+        ]
+      },
+      {
+        "name": "Build Tools",
+        "children": [
+          { "name": "Vite" },
+          { "name": "Webpack" },
+          { "name": "Rollup" },
+          { "name": "esbuild" },
+          { "name": "Parcel" },
+          { "name": "Turbopack" }
+        ]
+      },
+      {
+        "name": "Testing",
+        "children": [
+          { "name": "Vitest" },
+          { "name": "Jest" },
+          { "name": "Playwright" },
+          { "name": "Cypress" },
+          { "name": "Testing Library" }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Backend",
+    "children": [
+      {
+        "name": "Runtimes",
+        "children": [
+          { "name": "Node.js" },
+          { "name": "Deno" },
+          { "name": "Bun" }
+        ]
+      },
+      {
+        "name": "Languages",
+        "children": [
+          { "name": "Python" },
+          { "name": "Go" },
+          { "name": "Rust" },
+          { "name": "Java" },
+          { "name": "Kotlin" },
+          { "name": "Ruby" },
+          { "name": "Elixir" },
+          { "name": "C#" },
+          { "name": "PHP" }
+        ]
+      },
+      {
+        "name": "Frameworks",
+        "children": [
+          { "name": "Express" },
+          { "name": "Fastify" },
+          { "name": "NestJS" },
+          { "name": "Koa" },
+          { "name": "Hono" },
+          { "name": "Django" },
+          { "name": "FastAPI" },
+          { "name": "Flask" },
+          { "name": "Spring Boot" },
+          { "name": "Rails" },
+          { "name": "Laravel" }
+        ]
+      },
+      {
+        "name": "Databases",
+        "children": [
+          {
+            "name": "Relational",
+            "children": [
+              { "name": "PostgreSQL" },
+              { "name": "MySQL" },
+              { "name": "SQLite" },
+              { "name": "MariaDB" },
+              { "name": "Microsoft SQL Server" }
+            ]
+          },
+          {
+            "name": "NoSQL",
+            "children": [
+              { "name": "MongoDB" },
+              { "name": "DynamoDB" },
+              { "name": "Cassandra" },
+              { "name": "CouchDB" }
+            ]
+          },
+          {
+            "name": "Key-Value",
+            "children": [
+              { "name": "Redis" },
+              { "name": "Memcached" },
+              { "name": "etcd" }
+            ]
+          },
+          {
+            "name": "Search",
+            "children": [
+              { "name": "Elasticsearch" },
+              { "name": "OpenSearch" },
+              { "name": "Meilisearch" },
+              { "name": "Typesense" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Message Queues",
+        "children": [
+          { "name": "Kafka" },
+          { "name": "RabbitMQ" },
+          { "name": "NATS" },
+          { "name": "Amazon SQS" }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DevOps",
+    "children": [
+      {
+        "name": "Containers",
+        "children": [
+          { "name": "Docker" },
+          { "name": "Podman" },
+          { "name": "containerd" }
+        ]
+      },
+      {
+        "name": "Orchestration",
+        "children": [
+          { "name": "Kubernetes" },
+          { "name": "Nomad" },
+          { "name": "Docker Swarm" }
+        ]
+      },
+      {
+        "name": "CI/CD",
+        "children": [
+          { "name": "GitHub Actions" },
+          { "name": "GitLab CI" },
+          { "name": "CircleCI" },
+          { "name": "Jenkins" },
+          { "name": "Argo CD" },
+          { "name": "Buildkite" }
+        ]
+      },
+      {
+        "name": "Infrastructure as Code",
+        "children": [
+          { "name": "Terraform" },
+          { "name": "Pulumi" },
+          { "name": "Ansible" },
+          { "name": "CloudFormation" }
+        ]
+      },
+      {
+        "name": "Observability",
+        "children": [
+          { "name": "Prometheus" },
+          { "name": "Grafana" },
+          { "name": "Datadog" },
+          { "name": "Sentry" },
+          { "name": "OpenTelemetry" },
+          { "name": "New Relic" }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cloud",
+    "children": [
+      {
+        "name": "Providers",
+        "children": [
+          { "name": "AWS" },
+          { "name": "Google Cloud" },
+          { "name": "Microsoft Azure" },
+          { "name": "Cloudflare" },
+          { "name": "DigitalOcean" },
+          { "name": "Fly.io" },
+          { "name": "Vercel" },
+          { "name": "Netlify" }
+        ]
+      },
+      {
+        "name": "Edge / CDN",
+        "children": [
+          { "name": "Cloudflare Workers" },
+          { "name": "Fastly" },
+          { "name": "Akamai" },
+          { "name": "AWS CloudFront" }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Data & AI",
+    "children": [
+      {
+        "name": "Data Processing",
+        "children": [
+          { "name": "Spark" },
+          { "name": "Flink" },
+          { "name": "Airflow" },
+          { "name": "dbt" }
+        ]
+      },
+      {
+        "name": "Data Warehouses",
+        "children": [
+          { "name": "Snowflake" },
+          { "name": "BigQuery" },
+          { "name": "Redshift" },
+          { "name": "Databricks" }
+        ]
+      },
+      {
+        "name": "ML / AI",
+        "children": [
+          { "name": "PyTorch" },
+          { "name": "TensorFlow" },
+          { "name": "JAX" },
+          { "name": "Hugging Face" },
+          { "name": "LangChain" },
+          { "name": "LlamaIndex" }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mobile",
+    "children": [
+      { "name": "iOS (Swift)" },
+      { "name": "Android (Kotlin)" },
+      { "name": "React Native" },
+      { "name": "Flutter" },
+      { "name": "Expo" },
+      { "name": "Ionic" }
+    ]
+  },
+  {
+    "name": "Tools",
+    "children": [
+      {
+        "name": "Editors",
+        "children": [
+          { "name": "VS Code" },
+          { "name": "JetBrains IDEs" },
+          { "name": "Neovim" },
+          { "name": "Zed" },
+          { "name": "Sublime Text" }
+        ]
+      },
+      {
+        "name": "Version Control",
+        "children": [
+          { "name": "Git" },
+          { "name": "GitHub" },
+          { "name": "GitLab" },
+          { "name": "Bitbucket" }
+        ]
+      },
+      {
+        "name": "Package Managers",
+        "children": [
+          { "name": "npm" },
+          { "name": "pnpm" },
+          { "name": "yarn" },
+          { "name": "bun" }
+        ]
+      }
+    ]
+  }
+]
