@@ -241,7 +241,7 @@ const handleChildToggleCheck = (node, checked) => {
   color: #409eff;
 }
 
-.highlight {
+.node-label :deep(.highlight) {
   color: #409eff;
   font-weight: bold;
   background-color: rgba(64, 158, 255, 0.1);
